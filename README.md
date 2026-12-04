@@ -1,145 +1,176 @@
 
 <div align="center">
 
-<img src="./monisha-profile.webp" width="190" alt="Monisha Leena K" />
+<img src="./monisha-profile.webp" width="190" alt="Monisha Leena K - Profile Photo" />
 
 # MONISHA LEENA K
 
-### CSE (Artificial Intelligence & Machine Learning)
+### AI & MACHINE LEARNING STUDENT
 
-**Aspiring Software Developer | Python | AI & ML**
+**Aspiring Software Developer | Python | Web Development | AI/ML**
 
-Building ideas into meaningful applications.
+Building meaningful applications through technology and continuous learning.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
+<a href="https://github.com/monishaleena044">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 💜 ABOUT ME
+<div align="center">
+
+## ✦ ABOUT ME ✦
+
+</div>
 
 Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
 
-I'm passionate about software development, problem-solving and exploring intelligent technologies. I enjoy learning new concepts and developing practical applications.
+I'm interested in building software applications, exploring Artificial Intelligence and developing my problem-solving abilities.
 
 - 🎓 Third-year CSE (AI & ML) student
-- 💻 Interested in Software and Web Development
-- 🐍 Learning and improving Python programming
+- 💻 Interested in Software Development
+- 🐍 Learning Python and programming fundamentals
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Developing practical academic and personal projects
+- 🌐 Interested in Web Development
+- 🚀 Building practical projects and improving my skills
 - 🎯 Aspiring Software Developer
 
 ---
 
-## 🛠️ TECHNICAL SKILLS
+<div align="center">
 
-### Programming Languages
+## ✦ TECHNICAL SKILLS ✦
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+</div>
 
-### Web Development
+**Programming Languages**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+</p>
 
-### Tools
+**Web Development**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+**Tools**
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+<div align="center">
 
-### 💼 ConnectUp – Student Placement Portal
+## ✦ FEATURED PROJECTS ✦
 
-A full-stack placement and job portal designed to connect students with job opportunities, mentors, interview preparation and skill development.
+</div>
 
-### 🏥 MediSignal AI – Patient Early-Warning System
+### 01. 💼 ConnectUp – Student Placement Portal
 
-An AI-powered project that analyzes patient vital signs to identify potential health deterioration and provide early-warning insights.
+A full-stack placement and job portal designed to connect students with career opportunities, mentors, interview preparation and skill development.
 
-### 🔍 FakeHire AI – Recruitment Scam Detector
+### 02. 🏥 MediSignal AI – Patient Early-Warning System
+
+An AI-powered early-warning project that analyzes patient vital signs to identify potential health deterioration and provide decision-support insights.
+
+### 03. 🔍 FakeHire AI – Recruitment Scam Detector
 
 An AI-based project focused on identifying suspicious recruitment messages and potentially fraudulent job offers.
 
-### 🎧 Multilingual Audio Summarizer
+### 04. 🎧 Multilingual Audio Summarizer
 
-An application that converts multilingual audio into concise summaries, making long recordings easier to understand.
+An application that converts multilingual audio into concise summaries, helping users understand lectures, meetings and long recordings.
 
-### 🤖 AI Interview Assistant
+### 05. 🤖 AI Interview Assistant
 
 An AI-based interview preparation and English communication training application designed to help users practice interview skills.
 
-### 🍔 Food Ordering Application
+### 06. 🍔 Food Ordering Application
 
 A web-based food ordering application that provides users with a convenient online ordering experience.
 
 ---
 
-## 📊 GITHUB STATISTICS
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+## ✦ GITHUB ANALYTICS ✦
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="100%" src="https://streak-stats.demolab.com?user=monishaleena044&theme=tokyonight&hide_border=true" />
+<br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=monishaleena044&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🏆 CODING PROFILES
-
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/)
+## ✦ CURRENT LEARNING GOALS ✦
 
 </div>
 
----
-
-## 🎯 CURRENT GOALS
-
-- Strengthen Python programming fundamentals
-- Improve Data Structures and Algorithms
-- Develop Full Stack Development skills
-- Explore AI and Machine Learning
-- Build meaningful real-world applications
-- Prepare for software development placements
+- Strengthening Python programming
+- Improving Data Structures and Algorithms
+- Learning Full Stack Development
+- Exploring Artificial Intelligence and Machine Learning
+- Building real-world applications
+- Preparing for software development placements
 
 ---
-
-## 🌐 LET'S CONNECT
 
 <div align="center">
+
+## ✦ CODING PROFILES ✦
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+</a>
+
+<a href="https://codeforces.com/">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
+
+---
+
+## ✦ LET'S CONNECT ✦
 
 <a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
-<img src="https://img.shields.io/badge/LinkedIn-Monisha_Leena-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://github.com/monishaleena044">
-<img src="https://img.shields.io/badge/GitHub-monishaleena044-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
 </a>
 
-</div>
+<br/><br/>
 
----
+### 💜 LEARN · BUILD · IMPROVE · REPEAT
 
-<div align="center">
-
-### 💜 THANK YOU FOR VISITING MY PROFILE!
-
-**Learn • Build • Improve • Repeat**
+*Thank you for visiting my GitHub profile!*
 
 </div>
