@@ -1,47 +1,83 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:a78bfa&height=220&section=header&text=MONISHA%20LEENA%20K&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=60&descSize=16" width="100%" />
+# ✨ MONISHA LEENA K
 
+### CSE (Artificial Intelligence & Machine Learning)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Applications;Exploring+AI+%26+Machine+Learning;Learning+and+Growing+Every+Day" />
+**Aspiring Software Developer | Python | AI & Machine Learning**
+
+*Turning ideas into applications, one project at a time.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
 
 </div>
 
 ---
 
-## ✨ About Me
+## 💜 About Me
 
 Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializing in Artificial Intelligence and Machine Learning at **KIT, Coimbatore**.
 
-- 🎓 CSE (AI & ML) Student
-- 💻 Interested in Software Development and AI
-- 🌱 Currently strengthening my Python and programming skills
-- 🚀 Building practical projects and learning new technologies
-- 🎯 Aspiring Software Developer
+I'm passionate about software development, problem-solving and exploring AI-powered technologies. I enjoy building practical applications and continuously improving my technical skills.
+
+- 🎓 Third-year CSE (AI & ML) student
+- 💻 Interested in Software and Web Development
+- 🐍 Learning and improving Python programming
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🚀 Building real-world academic and personal projects
+- 🎯 Aspiring to become a Software Developer
 
 ---
 
 ## 🛠️ Technical Skills
 
-<div align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode&theme=dark" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-</div>
+### Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🎧 Multilingual Audio Summarizer | Converts multilingual audio into concise summaries |
-| 🤖 AI Interview Assistant | Interview preparation and English communication practice |
-| 🍔 Food Ordering App | Web-based food ordering application |
-| 💼 ConnectUp | Student placement and job portal |
-| 🏥 MediSignal AI | Patient deterioration early-warning project |
-| 🔍 FakeHire AI | Suspicious recruitment and job offer detection project |
+### 🎧 Multilingual Audio Summarizer
+
+An application that converts multilingual audio into clear and concise summaries, helping users understand lectures, meetings and long recordings.
+
+### 🤖 AI-Based Interview Assistant
+
+An AI-based interview preparation and English communication training application designed to help users improve their interview skills.
+
+### 🍔 Food Ordering Application
+
+A web-based food ordering application that provides users with a convenient online ordering experience.
+
+### 💼 ConnectUp
+
+A full-stack student placement and job portal designed to connect students with career opportunities, mentors and skill development resources.
+
+### 🏥 MediSignal AI
+
+An AI-powered early-warning system designed to identify potential patient health deterioration using vital sign data.
+
+### 🔍 FakeHire AI
+
+An AI-based project focused on identifying suspicious recruitment messages and potentially fraudulent job offers.
 
 ---
 
@@ -49,15 +85,22 @@ Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=monishaleena044&theme=tokyonight&hide_border=true" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthen Python and programming fundamentals
+- Improve Data Structures and Algorithms
+- Learn Full Stack Development
+- Explore AI and Machine Learning
+- Build useful real-world applications
+- Prepare for software development placements
 
 ---
 
@@ -65,13 +108,9 @@ Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializi
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Monisha_Leena-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
 
-<a href="https://github.com/monishaleena044">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-monishaleena044-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
 
 </div>
 
@@ -81,24 +120,6 @@ Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializi
 
 ### 💜 Thanks for visiting my profile!
 
-*Keep Learning. Keep Building. Keep Growing.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:a78bfa&height=100&section=footer" width="100%" />
+**Learn • Build • Improve • Repeat**
 
 </div>
-## Hi there 👋
-
-<!--
-**monishaleena044/monishaleena044** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
