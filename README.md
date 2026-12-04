@@ -1,149 +1,112 @@
 
 <div align="center">
 
-<img src="./monisha-profile.jpg" width="180" alt="Monisha Leena K" />
+# MONISHA LEENA K
 
-# Monisha Leena K
+**Computer Science Engineering | Artificial Intelligence & Machine Learning**
 
-### Computer Science Engineering | AI & Machine Learning
-
-**Aspiring Software Developer**
+Aspiring Software Developer
 
 Coimbatore, Tamil Nadu, India
 
-<a href="https://github.com/monishaleena044">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+[GitHub](https://github.com/monishaleena044) · [LinkedIn](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
 
 </div>
 
 ---
 
-## About Me
+## ABOUT
 
-Hello! I'm **Monisha Leena K**, a third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
+I am a third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
 
-I am passionate about software development and interested in creating practical applications that solve real-world problems.
-
-I enjoy learning new technologies, exploring AI-based solutions, and continuously improving my programming and problem-solving skills.
-
-- 🎓 Third-year CSE (AI & ML) student
-- 💻 Interested in Software Development
-- 🐍 Learning and developing with Python
-- 🌐 Exploring Web Development
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🚀 Building practical software projects
+I am interested in software development, web technologies and artificial intelligence. I enjoy building practical applications, learning new technologies and improving my problem-solving skills.
 
 ---
 
-## Technical Skills
+## EDUCATION
 
-| Category | Skills |
-|---|---|
+| Details | Information |
+|:---|:---|
+| Degree | Bachelor of Engineering |
+| Department | Computer Science and Engineering |
+| Specialization | Artificial Intelligence and Machine Learning |
+| Institution | KIT, Coimbatore |
+| Current Year | Third Year |
+
+---
+
+## TECHNICAL SKILLS
+
+| Category | Technologies |
+|:---|:---|
 | Programming | Python, C, Java |
 | Web Development | HTML, CSS |
 | AI & ML | Artificial Intelligence, Machine Learning |
 | Tools | Git, GitHub, VS Code |
-| Core Interests | Problem Solving, Software Development |
+| Areas of Interest | Software Development, Problem Solving |
 
 ---
 
-## Featured Projects
+## PROJECTS
 
-### 01. ConnectUp – Student Placement Portal
-
-A full-stack placement platform designed to connect students with job opportunities, mentors, interview preparation and skill development resources.
-
-**Focus:** Full Stack Development, Career Technology
-
-### 02. MediSignal AI – Patient Early-Warning System
-
-An AI-powered early-warning system that analyzes patient vital signs to identify potential health deterioration and provide decision-support insights.
-
-**Focus:** Artificial Intelligence, Healthcare Technology
-
-### 03. FakeHire AI – Recruitment Scam Detector
-
-An AI-based project designed to analyze recruitment messages and identify potentially suspicious job and internship offers.
-
-**Focus:** AI, Text Analysis, Cybersecurity
-
-### 04. Multilingual Audio Summarizer
-
-An application that converts multilingual audio recordings into concise summaries for easier understanding of lectures, meetings and discussions.
-
-**Focus:** Python, AI, Audio Processing
-
-### 05. AI-Based Interview Assistant
-
-An interview preparation and English communication training application designed to help users practice interview questions and improve communication skills.
-
-**Focus:** AI, Interview Preparation
-
-### 06. Food Ordering Application
-
-A web-based food ordering application designed to provide a simple and convenient ordering experience.
-
-**Focus:** Web Development
+| Project | Description |
+|:---|:---|
+| **ConnectUp** | Full-stack student placement portal with jobs, mentors, interview preparation and skill development. |
+| **MediSignal AI** | AI-powered patient vital-sign monitoring and early-warning decision-support system. |
+| **FakeHire AI** | AI-based recruitment scam and suspicious job offer detection system. |
+| **Multilingual Audio Summarizer** | Converts multilingual audio recordings into concise summaries. |
+| **AI Interview Assistant** | Interview preparation and English communication training application. |
+| **Food Ordering Application** | Web-based food ordering application. |
 
 ---
 
-## Education
+## CERTIFICATIONS
 
-**KIT – Kalaignarkarunanidhi Institute of Technology**
-
-Bachelor of Engineering – Computer Science and Engineering
-
-Specialization: Artificial Intelligence and Machine Learning
-
-Coimbatore, Tamil Nadu
-
----
-
-## Certifications & Learning
-
-- Infosys Springboard – AI Primer
-- NPTEL – Database Management Systems
-- NPTEL – Data Structures and Algorithms
-- Cisco – Python Essentials
-- Cisco – Cybersecurity
-- IBM SkillsBuild – Quantum Machine Learning
-- Coursera – Deep Learning and Reinforcement Learning
+| Certification | Platform |
+|:---|:---|
+| AI Primer | Infosys Springboard |
+| Database Management Systems | NPTEL |
+| Data Structures and Algorithms | NPTEL |
+| Python Essentials | Cisco |
+| Cybersecurity | Cisco |
+| Deep Learning and Reinforcement Learning | Coursera |
+| Quantum Machine Learning | IBM SkillsBuild |
 
 ---
 
-## Current Learning Goals
+## CURRENT LEARNING
 
-- Strengthening Python programming skills
-- Improving Data Structures and Algorithms
-- Learning Full Stack Development
-- Exploring AI and Machine Learning
-- Building real-world applications
-- Preparing for software development opportunities
+- Python Programming
+- Data Structures and Algorithms
+- Full Stack Development
+- Artificial Intelligence and Machine Learning
+- Software Development and Problem Solving
 
 ---
 
-## Let's Connect
+## CAREER INTERESTS
 
-I'm always interested in learning, collaborating and exploring new opportunities in technology.
+Interested in exploring opportunities in:
+
+- Junior Software Development
+- Full Stack Development
+- AI and ML Applications
+
+---
+
+## CONNECT WITH ME
+
+| Platform | Link |
+|:---|:---|
+| GitHub | [monishaleena044](https://github.com/monishaleena044) |
+| LinkedIn | [Monisha Leena K](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359) |
+
+---
 
 <div align="center">
 
-<a href="https://github.com/monishaleena044">
-  <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" />
-</a>
+**LEARN · BUILD · IMPROVE**
 
-<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<br/><br/>
-
-**LEARN • BUILD • GROW**
-
-*Thank you for visiting my profile!*
+*Continuously learning and growing through technology.*
 
 </div>
