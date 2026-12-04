@@ -1,11 +1,11 @@
 
 <div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/monishaleena044/monishaleena044/main/monisha-profile.webp"
-  width="190"
-  alt="Monisha Leena K"
-/>
+  <img
+    src="./WhatsApp%20Image%202026-11-30%20at%201...."
+    width="190"
+    alt="Monisha Leena K"
+  />
+</div>
 
 # MONISHA LEENA K
 
