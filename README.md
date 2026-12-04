@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:1e1b4b,50:6d28d9,100:a78bfa&text=MONISHA%20LEENA%20K&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=65&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:a78bfa&height=220&section=header&text=MONISHA%20LEENA%20K&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=60&descSize=16" width="100%" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Applications;Exploring+AI+%26+Machine+Learning;Learning+and+Growing+Every+Day" />
 
