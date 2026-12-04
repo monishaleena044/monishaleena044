@@ -3,9 +3,9 @@
 
 # MONISHA LEENA K
 
-**Computer Science Engineering | Artificial Intelligence & Machine Learning**
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Artificial+Intelligence+%26+Machine+Learning;Aspiring+Software+Developer;Always+Learning+and+Building" alt="Professional introduction" />
 
-Aspiring Software Developer
+**KIT – Kalaignarkarunanidhi Institute of Technology**
 
 Coimbatore, Tamil Nadu, India
 
@@ -15,17 +15,32 @@ Coimbatore, Tamil Nadu, India
 
 ---
 
-## ABOUT
+<div align="center">
 
-I am a third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
+### PROFILE
 
-I am interested in software development, web technologies and artificial intelligence. I enjoy building practical applications, learning new technologies and improving my problem-solving skills.
+*Building skills. Creating solutions. Growing through technology.*
+
+</div>
+
+## 01. About Me
+
+Hello! I'm **Monisha Leena K**, a third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
+
+I am interested in software development, web technologies and artificial intelligence. I enjoy developing practical applications, exploring new technologies and continuously improving my programming and problem-solving skills.
+
+- Third-year CSE (AI & ML) student
+- Interested in Software Development
+- Learning Python and programming fundamentals
+- Exploring Artificial Intelligence and Machine Learning
+- Interested in Web Development
+- Building practical academic and personal projects
 
 ---
 
-## EDUCATION
+## 02. Education
 
-| Details | Information |
+| Academic Details | Information |
 |:---|:---|
 | Degree | Bachelor of Engineering |
 | Department | Computer Science and Engineering |
@@ -35,23 +50,23 @@ I am interested in software development, web technologies and artificial intelli
 
 ---
 
-## TECHNICAL SKILLS
+## 03. Technical Skills
 
 | Category | Technologies |
 |:---|:---|
-| Programming | Python, C, Java |
+| Programming Languages | Python, C, Java |
 | Web Development | HTML, CSS |
 | AI & ML | Artificial Intelligence, Machine Learning |
 | Tools | Git, GitHub, VS Code |
-| Areas of Interest | Software Development, Problem Solving |
+| Core Interests | Software Development, Problem Solving |
 
 ---
 
-## PROJECTS
+## 04. Featured Projects
 
 | Project | Description |
 |:---|:---|
-| **ConnectUp** | Full-stack student placement portal with jobs, mentors, interview preparation and skill development. |
+| **ConnectUp** | Full-stack student placement portal with job opportunities, mentors, interview preparation and skill development. |
 | **MediSignal AI** | AI-powered patient vital-sign monitoring and early-warning decision-support system. |
 | **FakeHire AI** | AI-based recruitment scam and suspicious job offer detection system. |
 | **Multilingual Audio Summarizer** | Converts multilingual audio recordings into concise summaries. |
@@ -60,7 +75,7 @@ I am interested in software development, web technologies and artificial intelli
 
 ---
 
-## CERTIFICATIONS
+## 05. Certifications
 
 | Certification | Platform |
 |:---|:---|
@@ -74,39 +89,50 @@ I am interested in software development, web technologies and artificial intelli
 
 ---
 
-## CURRENT LEARNING
+## 06. Current Learning
 
-- Python Programming
-- Data Structures and Algorithms
-- Full Stack Development
-- Artificial Intelligence and Machine Learning
-- Software Development and Problem Solving
+| Focus Area | Learning Goal |
+|:---|:---|
+| Python | Strengthening programming fundamentals |
+| DSA | Improving problem-solving skills |
+| Full Stack Development | Building web applications |
+| Artificial Intelligence | Exploring AI applications |
+| Machine Learning | Understanding ML concepts |
 
 ---
 
-## CAREER INTERESTS
+## 07. Career Interests
 
-Interested in exploring opportunities in:
+Interested in developing my career in:
 
 - Junior Software Development
 - Full Stack Development
-- AI and ML Applications
+- AI and Machine Learning Applications
+
+My goal is to build reliable, useful and practical software solutions while continuously learning new technologies.
 
 ---
 
-## CONNECT WITH ME
+## 08. Connect With Me
 
-| Platform | Link |
-|:---|:---|
-| GitHub | [monishaleena044](https://github.com/monishaleena044) |
-| LinkedIn | [Monisha Leena K](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359) |
+<div align="center">
+
+<a href="https://github.com/monishaleena044">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-**LEARN · BUILD · IMPROVE**
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=17&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=500&lines=Learn+%7C+Build+%7C+Improve;Turning+Ideas+Into+Applications;Growing+One+Project+At+A+Time" alt="Closing message" />
 
-*Continuously learning and growing through technology.*
+**Thank you for visiting my profile.**
 
 </div>
