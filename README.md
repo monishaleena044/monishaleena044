@@ -1,7 +1,11 @@
 
 <div align="center">
 
-<img src="./monisha-profile.webp" width="190" alt="Monisha Leena K - Profile Photo" />
+<img
+  src="https://raw.githubusercontent.com/monishaleena044/monishaleena044/main/monisha-profile.webp"
+  width="190"
+  alt="Monisha Leena K"
+/>
 
 # MONISHA LEENA K
 
@@ -84,14 +88,6 @@ I'm interested in building software applications, exploring Artificial Intellige
 
 A full-stack placement and job portal designed to connect students with career opportunities, mentors, interview preparation and skill development.
 
-### 02. 🏥 MediSignal AI – Patient Early-Warning System
-
-An AI-powered early-warning project that analyzes patient vital signs to identify potential health deterioration and provide decision-support insights.
-
-### 03. 🔍 FakeHire AI – Recruitment Scam Detector
-
-An AI-based project focused on identifying suspicious recruitment messages and potentially fraudulent job offers.
-
 ### 04. 🎧 Multilingual Audio Summarizer
 
 An application that converts multilingual audio into concise summaries, helping users understand lectures, meetings and long recordings.
@@ -110,13 +106,11 @@ A web-based food ordering application that provides users with a convenient onli
 
 ## ✦ GITHUB ANALYTICS ✦
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true" width="95%" />
 
-<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" width="95%" />
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
+</div>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=monishaleena044&theme=tokyonight&hide_border=true" />
 
