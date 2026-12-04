@@ -1,116 +1,136 @@
 
 <div align="center">
 
-# ✨ MONISHA LEENA K
+<img src="./monisha-profile.webp" width="190" alt="Monisha Leena K" />
+
+# MONISHA LEENA K
 
 ### CSE (Artificial Intelligence & Machine Learning)
 
-**Aspiring Software Developer | Python | AI & Machine Learning**
+**Aspiring Software Developer | Python | AI & ML**
 
-*Turning ideas into applications, one project at a time.*
+Building ideas into meaningful applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
 
 </div>
 
 ---
 
-## 💜 About Me
+## 💜 ABOUT ME
 
-Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializing in Artificial Intelligence and Machine Learning at **KIT, Coimbatore**.
+Hello! I'm **Monisha Leena K**, a third-year Computer Science student specializing in Artificial Intelligence and Machine Learning at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
 
-I'm passionate about software development, problem-solving and exploring AI-powered technologies. I enjoy building practical applications and continuously improving my technical skills.
+I'm passionate about software development, problem-solving and exploring intelligent technologies. I enjoy learning new concepts and developing practical applications.
 
 - 🎓 Third-year CSE (AI & ML) student
 - 💻 Interested in Software and Web Development
 - 🐍 Learning and improving Python programming
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Building real-world academic and personal projects
-- 🎯 Aspiring to become a Software Developer
+- 🚀 Developing practical academic and personal projects
+- 🎯 Aspiring Software Developer
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ TECHNICAL SKILLS
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Tools & Technologies
+### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
+
+### 💼 ConnectUp – Student Placement Portal
+
+A full-stack placement and job portal designed to connect students with job opportunities, mentors, interview preparation and skill development.
+
+### 🏥 MediSignal AI – Patient Early-Warning System
+
+An AI-powered project that analyzes patient vital signs to identify potential health deterioration and provide early-warning insights.
+
+### 🔍 FakeHire AI – Recruitment Scam Detector
+
+An AI-based project focused on identifying suspicious recruitment messages and potentially fraudulent job offers.
 
 ### 🎧 Multilingual Audio Summarizer
 
-An application that converts multilingual audio into clear and concise summaries, helping users understand lectures, meetings and long recordings.
+An application that converts multilingual audio into concise summaries, making long recordings easier to understand.
 
-### 🤖 AI-Based Interview Assistant
+### 🤖 AI Interview Assistant
 
-An AI-based interview preparation and English communication training application designed to help users improve their interview skills.
+An AI-based interview preparation and English communication training application designed to help users practice interview skills.
 
 ### 🍔 Food Ordering Application
 
 A web-based food ordering application that provides users with a convenient online ordering experience.
 
-### 💼 ConnectUp
-
-A full-stack student placement and job portal designed to connect students with career opportunities, mentors and skill development resources.
-
-### 🏥 MediSignal AI
-
-An AI-powered early-warning system designed to identify potential patient health deterioration using vital sign data.
-
-### 🔍 FakeHire AI
-
-An AI-based project focused on identifying suspicious recruitment messages and potentially fraudulent job offers.
-
 ---
 
-## 📊 GitHub Analytics
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=monishaleena044&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true)
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishaleena044&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="100%" src="https://streak-stats.demolab.com?user=monishaleena044&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎯 Current Goals
+## 🏆 CODING PROFILES
 
-- Strengthen Python and programming fundamentals
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/)
+
+</div>
+
+---
+
+## 🎯 CURRENT GOALS
+
+- Strengthen Python programming fundamentals
 - Improve Data Structures and Algorithms
-- Learn Full Stack Development
+- Develop Full Stack Development skills
 - Explore AI and Machine Learning
-- Build useful real-world applications
+- Build meaningful real-world applications
 - Prepare for software development placements
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 LET'S CONNECT
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Monisha_Leena-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monisha-leena-kumar-a23b80359)
+<a href="https://www.linkedin.com/in/monisha-leena-kumar-a23b80359">
+<img src="https://img.shields.io/badge/LinkedIn-Monisha_Leena-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-monishaleena044-181717?style=for-the-badge&logo=github)](https://github.com/monishaleena044)
+<a href="https://github.com/monishaleena044">
+<img src="https://img.shields.io/badge/GitHub-monishaleena044-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -118,7 +138,7 @@ An AI-based project focused on identifying suspicious recruitment messages and p
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+### 💜 THANK YOU FOR VISITING MY PROFILE!
 
 **Learn • Build • Improve • Repeat**
 
